@@ -1,0 +1,109 @@
+body{
+    background-color: black;
+}
+.thoughtbot{
+    color: white;
+}
+.nav{
+    text-decoration: none;
+    display: flex;
+
+justify-content: center;
+margin-top: -48px;
+}
+.link{
+    margin-top:10px;
+    border: 2px solid greenyellow;
+    border-radius: 20px;
+    text-decoration: none;
+    justify-content: space-around;
+    color: white;
+    padding: 10px;
+}
+.Bootstrap{
+    text-decoration: none;
+    font-size: 30.688px
+}
+.duck{
+    color: white;
+}
+.claude{
+    color: white;
+}
+.LLM{
+    color: white;
+}
+.bike{
+    color: white;
+}
+.budget{
+    color: white;
+}
+.Lovable{
+color: white;
+}
+.shed{
+    color: white;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(34, 20, 20);
+    margin-bottom: 100px;
+    padding: 15px 30px;
+}
+
+.navlinks{
+    margin-left: 300px;
+    display: flex;
+    gap: 25px;
+    color: white;
+    list-style: none;
+}
+
+select{
+    background: transparent;
+    color: white;
+    letter-spacing: 2px;
+    font-size: 20px;
+    border: none;
+}
+
+.studies{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.blog{
+    text-decoration: none;
+    color: orange;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.started{
+    background-color: red;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 25px;
+    letter-spacing: 2px;
+    font-size: 20px;
+    text-decoration: none;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px
+}
+.submain{
+    width: 65%;
+
+}
